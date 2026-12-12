@@ -1,1 +1,0 @@
-import{r as t,s as n}from"./lang-choice.D-KZuTQk.js";const a=document.querySelector("[data-lang-prompt]");a&&((navigator.languages?.length?navigator.languages:[navigator.language]).some(e=>e?.toLowerCase().startsWith("th"))&&!t()&&(a.hidden=!1),a.querySelector("[data-lang-dismiss]")?.addEventListener("click",()=>{n("en"),a.hidden=!0}));
