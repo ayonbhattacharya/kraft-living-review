@@ -1,3 +1,3 @@
-# Kraft Living Interiors — review draft
+# Kraft Living Interiors — review build
 
-Published copy of the review pages, for sharing with reviewers. Generated from the private project repo; do not edit here.
+Built output of the private project repo (Astro), published for reviewers. Do not edit here.
