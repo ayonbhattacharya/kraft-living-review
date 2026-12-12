@@ -1,0 +1,1 @@
+function c(){return!!(window.__klAnalytics?.ga&&typeof window.gtag=="function")}function a(o,i={}){if(!c())return;const t={};for(const[e,n]of Object.entries(i))n!==void 0&&n!==""&&(t[e]=n);window.gtag("event",o,t)}export{a as t};
